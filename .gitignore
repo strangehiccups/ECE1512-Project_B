@@ -1,0 +1,7 @@
+*.tif
+*.mov
+*.h5
+*.venv
+__pycache__/
+*.pyc
+*.pkl
