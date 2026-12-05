@@ -5,5 +5,5 @@
 __pycache__/
 *.pyc
 *.pkl
-data_1um_bicubic/*
+data_1um_bicubic/**
 !data_1um_bicubic/.gitkeep
