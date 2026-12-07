@@ -113,6 +113,8 @@ def compare_jpeg(model, loader, device, output_dir, qualities=(1, 10, 30, 50, 70
     fig.savefig(output_dir/'rate_distortion.png', dpi=160); plt.show()
     fig, ax = plt.subplots(figsize=(8,5))
     ax.plot([r['actual_bpp'] for r in jpeg], [r['mean_ssim'] for r in jpeg], 'o-', label='JPEG')
+    for row in jpeg:
+        ax.annotate(row['method'].replace('JPEG ', ''), (row['actual_bpp'], row['mean_ssim']), xytext=(4,5), textcoords='offset points')
     ax.scatter(dnn['actual_bpp'], dnn['mean_ssim'], marker='*', s=180, label='DNN')
     ax.set(xlabel='Bits per pixel', ylabel='Mean RGB SSIM')
     ax.grid(alpha=.25); ax.legend(); fig.tight_layout()
