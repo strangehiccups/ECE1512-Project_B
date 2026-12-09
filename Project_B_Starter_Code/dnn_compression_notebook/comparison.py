@@ -158,7 +158,7 @@ def visualize_decoded(model, stream_path, original_path, output_dir, jpeg_qualit
     fig.suptitle('Reconstruction from the saved compressed file — different actual rates', fontsize=13)
     fig.tight_layout(); fig.savefig(output_dir/'decoded_image_comparison.png', dpi=180)
     Image.fromarray(np.rint(decoded*255).clip(0,255).astype(np.uint8)).save(output_dir/'decoded_image.png')
-    print('Decoded from:', stream_path)
-    print('Saved:', output_dir/'decoded_image.png')
+    print('Decoded from:', stream_path.name)
+    print('Saved:', output_dir.parent.name + '/' + output_dir.name + '/decoded_image.png')
     plt.show()
     return decoded

@@ -1,0 +1,8 @@
+{
+  "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\solution_straight_through_20261208_152205_627087\\best.pt",
+  "mse": 0.0005054872162872925,
+  "psnr": 33.92917537689209,
+  "ssim": 0.945780023932457,
+  "estimated_bpp": 1.7569049894809723,
+  "loss": 0.0006811777152353898
+}

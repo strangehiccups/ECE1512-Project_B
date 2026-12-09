@@ -1,0 +1,8 @@
+{
+  "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\sweep_rate_penalty_0.01_20261208_172036_086097\\best.pt",
+  "mse": 0.001210811489727348,
+  "psnr": 30.120821952819824,
+  "ssim": 0.8991276025772095,
+  "estimated_bpp": 1.2864398062229156,
+  "loss": 0.014075209551956505
+}

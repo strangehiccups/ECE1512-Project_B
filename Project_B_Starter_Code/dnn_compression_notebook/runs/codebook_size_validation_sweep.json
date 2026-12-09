@@ -1,0 +1,38 @@
+[
+  {
+    "codebook_size": 16,
+    "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\sweep_codebook_size_16_20261208_193314_059210\\best.pt",
+    "mse": 0.0013478609325829893,
+    "psnr": 30.03055477142334,
+    "ssim": 0.8972309529781342,
+    "estimated_bpp": 0.8773267418146133,
+    "loss": 0.0014355936067644507
+  },
+  {
+    "codebook_size": 64,
+    "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\sweep_codebook_size_64_20261208_194151_877060\\best.pt",
+    "mse": 0.0008267776574939489,
+    "psnr": 32.415382385253906,
+    "ssim": 0.9268378168344498,
+    "estimated_bpp": 1.3271137475967407,
+    "loss": 0.000959489032253623
+  },
+  {
+    "codebook_size": 256,
+    "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\sweep_codebook_size_256_20261208_195041_744396\\best.pt",
+    "mse": 0.000535484628926497,
+    "psnr": 33.963507652282715,
+    "ssim": 0.9425030648708344,
+    "estimated_bpp": 1.7807161808013916,
+    "loss": 0.0007135562470066361
+  },
+  {
+    "codebook_size": 1024,
+    "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\sweep_codebook_size_1024_20261208_200005_134809\\best.pt",
+    "mse": 0.0003955217107431963,
+    "psnr": 35.18225288391113,
+    "ssim": 0.95368492603302,
+    "estimated_bpp": 2.2414968609809875,
+    "loss": 0.0006196713968412951
+  }
+]

@@ -1,6 +1,0 @@
-{
-  "device": "cuda",
-  "training_seconds": 112.68713979999302,
-  "parameter_count": 195987,
-  "peak_allocated_gpu_mib": 278.046875
-}

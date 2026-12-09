@@ -1,0 +1,8 @@
+{
+  "checkpoint": "c:\\Users\\edwin\\Documents\\Work\\DSO\\Learning\\Masters\\UofT\\Sem 3\\ECE1512\\ECE1512-Project_B\\Project_B_Starter_Code\\dnn_compression_notebook\\runs\\sweep_codebook_size_1024_20261208_200005_134809\\best.pt",
+  "mse": 0.0003935754102712963,
+  "psnr": 35.247952938079834,
+  "ssim": 0.9534722045063972,
+  "estimated_bpp": 2.2490634322166443,
+  "loss": 0.0006184817534929607
+}
